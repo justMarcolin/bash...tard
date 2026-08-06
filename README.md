@@ -28,8 +28,8 @@ Il progetto nasce come esperimento personale per esplorare l'utilizzo di modelli
 ### 1. Clona la repository
 
 ```bash
-git clone https://github.com/justMarcolin/bash-tard.git
-cd bash-tard
+git clone https://github.com/justMarcolin/bash...tard.git
+cd bash...tard
 ```
 
 ### 2. Installa le dipendenze
